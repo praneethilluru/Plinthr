@@ -1,0 +1,17 @@
+{
+  "name": "Plinthr — All-in-One Local Studio",
+  "short_name": "Plinthr",
+  "description": "750+ browser-local creative, PDF, developer, data, and LaTeX resume tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a11",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
